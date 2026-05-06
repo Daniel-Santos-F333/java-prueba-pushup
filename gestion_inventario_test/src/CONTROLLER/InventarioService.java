@@ -17,6 +17,14 @@ public class InventarioService {
     public ArrayList<Producto> listar() {
         return lista;
     }
-
+    
+    public Producto buscarId(int id) {
+    for (Producto p : lista) {
+        if (p.getId() == id) {
+            return p;
+        }
+    }
+    return null;
+    }
 }
 
