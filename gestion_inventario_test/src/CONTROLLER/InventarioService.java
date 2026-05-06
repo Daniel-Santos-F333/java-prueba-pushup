@@ -26,5 +26,20 @@ public class InventarioService {
     }
     return null;
     }
+    
+    public void eliminar(int id) {
+        Producto encontrado = buscarId(id);
+        if (encontrado != null) {
+            lista.remove(encontrado);
+        }
+    }
+    
+    public void actualizar(int id, double nuevoPrecio, int nuevoStock) {
+        Producto encontrado = buscarId(id);
+        if (encontrado != null) {
+            encontrado.setPrecio(nuevoPrecio);
+            encontrado.setStock(nuevoStock);
+        }
+    }
 }
 
